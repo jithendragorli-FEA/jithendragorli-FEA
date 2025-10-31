@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Jithendra Gorli
 
-<!--
-**jithendragorli-FEA/jithendragorli-FEA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧠 About Me
+I'm a **Mechanical Design Engineer** specialized in **Finite Element Analysis (FEA)** and **Machine Design**.  
+Currently working as an **FEA Engineer (R&D EXECUTIVE)  at EIMCO ELECON India Ltd**, focusing on:
+- Structure validation and optimization for mining, construction and defence vehicles  
+- Structural, Vibrational, Fatigue and nonlinear analysis using ANSYS  
+- CAD modelling in Creo and cost optimization  
+- New Product Development concept design and Design for Manufacturing (DFM)
+- Have experience in costing and manufacturing processes
 
-Here are some ideas to get you started:
+### 🧰 Tools & Skills
+- **Simulation:** ANSYS Mechanical, Creo Simulate, ANSYS APDL, Abaqus 
+- **CAD:** Creo Parametric, CATIA  
+- **Programming:** Python (basic) 
+- **Costing:** Zero-Based Costing, BOM standardization, Should Costing  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧩 Projects
+- 🚜 Nonlinear FEA of ROPS for underground mining and construction vehicles (IS 3471)   
+- ⚙️ Conceptual design for defence autonomous vehicles (Vehicle Dynamics)  
+- 🧪 Static structural and linear dynamic analysis for different vehicle structures like chassis, frames, links, arms etc.,
+- 💡 Cost reduction and design optimization for various vehicles
+ 
+### 📫 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/jithendra-gorli) | [Email](mailto:jithendragorli18@gmail.com)
