@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Jithendra Gorli
 
 ### 🧠 About Me
-I'm a **Mechanical Design Engineer** specialized in **Finite Element Analysis (FEA)** and **Machine Design**.  
+I'm a **Structural Design Engineer** specialized in **Finite Element Analysis (FEA)** and **Machine Design**.  
 Currently working as an **FEA Engineer (R&D EXECUTIVE)  at EIMCO ELECON India Ltd**, focusing on:
 - Structure validation and optimization for mining, construction and defence vehicles  
 - Structural, Vibrational, Fatigue and nonlinear analysis using ANSYS  
